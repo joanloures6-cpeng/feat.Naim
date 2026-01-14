@@ -1,0 +1,12 @@
+body {
+    background-color: red;
+}
+.box {
+    background-color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.box h1 {
+    text-align: center;
+    font-size: 10px;
+}
